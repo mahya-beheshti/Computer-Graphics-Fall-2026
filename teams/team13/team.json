@@ -1,0 +1,17 @@
+{
+  "id": "team13",
+  "title": "شهربازی",
+  "title_en": "Amusement Park",
+  "members": [
+    {
+      "name": "Mahsa Kashani",
+      "student_id": "40131034",
+      "github": "mahsa-kashani"
+    },
+    {
+      "name": "Mahya Meheshti",
+      "student_id": "40131060",
+      "github": "mahya-beheshti"
+    }
+  ]
+}
